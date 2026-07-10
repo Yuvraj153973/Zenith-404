@@ -1,0 +1,74 @@
+{
+  "profile": {
+    "fullName": "Yuvraj",
+    "graduationYear": 2030,
+    "university": "stanford",
+    "major": "cs",
+    "incomeSource": "allowence + internship",
+    "monthlyBudget": 1000.0,
+    "financialGoal": "self fund a car before graduation",
+    "savingsGoal": 0.0,
+    "savedAmount": 500.0,
+    "gpa": 0.0
+  },
+  "expenses": [
+    {
+      "id": "exp_1782740501934",
+      "title": "xyz",
+      "amount": 100.0,
+      "category": "Food & Dining",
+      "period": "weekly",
+      "date": "2026-06-29T17:41:41.934733",
+      "note": "",
+      "flagged": true
+    }
+  ],
+  "budgetCategories": [
+    {
+      "name": "Food & Dining",
+      "allocated": 100.0,
+      "spent": 100.0,
+      "color": "#10B981"
+    },
+    {
+      "name": "Tech & Books",
+      "allocated": 100.0,
+      "spent": 0.0,
+      "color": "#6366F1"
+    },
+    {
+      "name": "Coffee & Social",
+      "allocated": 50.0,
+      "spent": 0.0,
+      "color": "#F59E0B"
+    },
+    {
+      "name": "Rent & Living",
+      "allocated": 500.0,
+      "spent": 0.0,
+      "color": "#0F172A"
+    },
+    {
+      "name": "Transport",
+      "allocated": 50.0,
+      "spent": 0.0,
+      "color": "#06B6D4"
+    }
+  ],
+  "forecast": [],
+  "scholarships": [],
+  "mentorPrompts": [
+    {
+      "question": "How should I start my budget?",
+      "answer": ""
+    },
+    {
+      "question": "What should I track first?",
+      "answer": ""
+    },
+    {
+      "question": "How much can I safely spend this week?",
+      "answer": ""
+    }
+  ]
+}
