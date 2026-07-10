@@ -37,6 +37,106 @@ To run on Chrome:
 flutter run -d chrome
 ```
 
+## Download and Setup
+
+### Option 1: Clone with Git
+
+```bash
+git clone https://github.com/Yuvraj153973/Zenith-404.git
+cd Zenith-404
+```
+
+### Option 2: Download ZIP
+
+1. Open the GitHub repository.
+2. Click **Code**.
+3. Click **Download ZIP**.
+4. Extract the ZIP file.
+5. Open the extracted folder in VS Code or Android Studio.
+
+### Install Requirements
+
+Before running the app, install:
+
+- Flutter SDK
+- Android Studio
+- Android SDK and Android SDK Platform Tools
+- A code editor such as VS Code or Android Studio
+
+Check that Flutter is installed correctly:
+
+```bash
+flutter doctor
+```
+
+If Flutter reports Android setup issues, open Android Studio and install the missing Android SDK components from **Settings > Languages & Frameworks > Android SDK**.
+
+Install the app dependencies:
+
+```bash
+flutter pub get
+```
+
+## Run on an Android Device
+
+### 1. Enable Developer Options
+
+On your Android phone:
+
+1. Open **Settings**.
+2. Go to **About phone**.
+3. Tap **Build number** 7 times to enable Developer Options.
+4. Go back to **Settings** and open **Developer options**.
+5. Turn on **USB debugging**.
+
+### 2. Connect the Phone
+
+1. Connect your Android phone to your computer with a USB cable.
+2. On the phone, allow the USB debugging permission when prompted.
+3. Check that Flutter detects the device:
+
+```bash
+flutter devices
+```
+
+Your phone should appear in the device list.
+
+### 3. Run the App
+
+From the project folder, run:
+
+```bash
+flutter run
+```
+
+If multiple devices are connected, choose the Android device ID from:
+
+```bash
+flutter devices
+```
+
+Then run:
+
+```bash
+flutter run -d DEVICE_ID
+```
+
+Replace `DEVICE_ID` with the device ID shown by Flutter.
+
+### Build an APK
+
+To create an Android APK that can be installed manually:
+
+```bash
+flutter build apk
+```
+
+The APK will be created at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
 ## AI Mentor
 
 The mentor feature expects Ollama to be running locally.
