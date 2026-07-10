@@ -62,6 +62,9 @@ Before running the app, install:
 - Android Studio
 - Android SDK and Android SDK Platform Tools
 - A code editor such as VS Code or Android Studio
+- Ollama and the model Qwen 2.5 model downloaded using it
+
+  **Note** - You need to have Ollama open while running the app if you wish to use the on device AI. The on-device AI does not work on android emulator or an android device 
 
 Check that Flutter is installed correctly:
 
