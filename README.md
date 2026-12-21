@@ -1,9 +1,9 @@
 # Zenith AI
 
-Hackathon Saturn Group 1 app.
-
 [!NOTE]
 AI-Generated Project: This project was developed entirely using AI tools as part of a school hackathon requirement. The application was generated with the assistance of OpenAI Codex and GitHub Copilot, which were used for code generation, implementation, and development. This was an intentional part of the hackathon's requirements and objectives.
+
+Hackathon Saturn Group 1 app.
 
 Zenith AI is a Flutter app for student-focused personal finance. It helps track expenses, plan a monthly budget, forecast upcoming costs, save student profile details, and get money guidance through a local AI mentor workflow.
 
